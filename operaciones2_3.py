@@ -26,3 +26,17 @@ def guardar_expedientes(codigos, dnis, nombres, apellidos, correos, telefonos, a
         for i in range(len(codigos)):
             linea = f"{codigos[i]}|{dnis[i]}|{nombres[i]}|{apellidos[i]}|{correos[i]}|{telefonos[i]}|{asuntos[i]}|{descripciones[i]}\n"
             archivo.write(linea)
+            
+def cargar_expedientes(codigos, dnis, nombres, apellidos, correos, telefonos, asuntos, descripciones):
+    with open(ARCHIVO_DATOS, "r", encoding="utf-8") as archivo:
+        for linea in archivo:
+            datos = linea.strip().split("|")
+            if len(datos) == 8:
+                codigos.append(datos[0])
+                dnis.append(datos[1])
+                nombres.append(datos[2])
+                apellidos.append(datos[3])
+                correos.append(datos[4])
+                telefonos.append(datos[5])
+                asuntos.append(datos[6])
+                descripciones.append(datos[7])
