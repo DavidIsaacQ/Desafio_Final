@@ -6,3 +6,8 @@ def buscar_expediente_por_dni(codigos, dnis, nombres, apellidos, correos, telefo
 
     dni_buscado = input("Ingrese el DNI a consultar: ").strip()
     encontrado = False
+
+    for i in range(len(dnis)):
+        if dnis[i] == dni_buscado:
+
+
