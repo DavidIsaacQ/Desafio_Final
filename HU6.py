@@ -9,5 +9,14 @@ def buscar_expediente_por_dni(codigos, dnis, nombres, apellidos, correos, telefo
 
     for i in range(len(dnis)):
         if dnis[i] == dni_buscado:
+            print("-" * 45)
+            print(f"Código      : {codigos[i]}")
+            print(f"Ciudadano   : {nombres[i]} {apellidos[i]} (DNI: {dnis[i]})")
+            print(f"Contacto    : {correos[i]} | Tel: {telefonos[i]}")
+            print(f"Asunto      : {asuntos[i]}")
+            print(f"Descripción : {descripciones[i]}")
+            encontrado = True
 
+    if not encontrado:
+        print(f"[i] No se encontraron expedientes registrados con el DNI {dni_buscado}.")
 
