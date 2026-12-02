@@ -1,0 +1,59 @@
+EXP-001|72879693|Ruben Vargas|Vargas|correo@gmail.com|973473713|Camaras|Deseo saber cuantas camaras tiene la municipalidad de SJL
+EXP-002|07845123|Maria Elena|Quispe Huaman|maria.quispe@gmail.com|987654321|Licencia de funcionamiento|Solicitud de licencia municipal para bodega en Av. Canto Grande
+EXP-003|45128963|Carlos Alberto|Mendoza Rojas|cmendoza88@hotmail.com|912345678|Limpieza publica|Acumulacion de residuos solidos en el cruce de Av. Proceres con Los Jardines
+EXP-004|70458912|Lucia Fernanda|Torres Salazar|lucia.torres@outlook.com|945612378|Serenazgo|Solicitud de mayor patrullaje nocturno en la Urb. Zarate por robos frecuentes
+EXP-005|09451287|Jose Luis|Flores Mamani|jflores.m@gmail.com|963258741|Alumbrado publico|Postes de luz malogrados en el parque zonal Huiracocha desde hace dos semanas
+EXP-006|48751236|Ana Paula|Castillo Paredes|anacastillo@gmail.com|951753852|Certificado de parametros|Tramite de certificado de parametros urbanisticos para vivienda en Mangomarca
+EXP-007|72879693|Ruben Vargas|Vargas|correo@gmail.com|973473713|Estado de tramite|Consulta sobre el avance de inspeccion de camaras de videovigilancia en Campoy
+EXP-008|10258963|Jorge Antonio|Ramos Gutierrez|jramos.g@yahoo.com|984123657|Defensa Civil|Solicitud de inspeccion tecnica de seguridad en edificaciones para local comercial
+EXP-009|41258796|Rosa Angelica|Chavez Vilca|rosa.chavez@gmail.com|975318642|Arbitrios municipales|Solicitud de fraccionamiento de deuda de impuesto predial y arbitrios 2026
+EXP-010|73654128|Diego Armando|Silva Espinoza|diego.silva@upn.pe|936985214|Acceso a la informacion|Pedido de copia fedateada de ordenanza sobre comercio ambulatorio en Bayovar
+EXP-011|08521479|Carmen Rosa|Diaz Morales|carmen.diaz@gmail.com|925874163|Poda de arboles|Ramas de arboles de gran altura interfieren con cables electricos en Las Flores
+EXP-012|46985214|Luis Miguel|Herrera Campos|lmherrera@hotmail.com|914785236|Fiscalizacion|Denuncia por ruidos molestos de taller mecanico clandestino en Av. Wiesse
+EXP-013|71458963|Valeria Sofia|Cruzado Leon|valeria.cruzado@gmail.com|998745632|Matrimonio civil|Solicitud de apertura de pliego matrimonial y reserva de fecha en palacio municipal
+EXP-014|42369851|Pedro Pablo|Gomez Aguilar|pgomez.a@outlook.com|987123456|Bacheo de pistas|Reparacion urgente de forados en la pista auxiliar de Av. Santa Rosa
+EXP-015|06547892|Elena Beatriz|Sotomayor Ruiz|esotomayor@gmail.com|965478912|Constancia de posesion|Tramite de constancia de posesion para servicios basicos en AA.HH. Mariscal Caceres
+EXP-016|74589632|Kevin Arnold|Paredes Soto|kparedes99@gmail.com|954123687|Carnet de sanidad|Renovacion de carnet de sanidad para manipulacion de alimentos en restaurante
+EXP-017|47852149|Patricia Janet|Vega Navarro|pvega.navarro@gmail.com|941258963|Areas verdes|Falta de riego y mantenimiento en el parque principal de la Urb. San Carlos
+EXP-018|09874561|Hector Manuel|Cordova Perez|hcordova@hotmail.com|932145698|Transporte y transito|Instalacion de rompemuelles frente a colegio inicial en Canto Rey
+EXP-019|72145896|Gabriela Alejandra|Reyes Mendoza|greyes.m@gmail.com|921456987|Demuna|Solicitud de orientacion legal y conciliacion por tenencia y alimentos
+EXP-020|43698521|Oscar Eduardo|Medina Valverde|omedina@outlook.com|919876543|Subdivision de lote|Aprobacion de plano de subdivision de predio urbano en Coop. La Huayrona
+EXP-021|75412369|Fiorella Gianina|Ortiz Delgado|fortiz.d@gmail.com|988521479|Espectaculos publicos|Autorizacion temporal para evento deportivo benefico en losa comunal
+EXP-022|07412589|Manuel Jesus|Palacios Tapia|mpalacios@gmail.com|977412589|Numeracion municipal|Asignacion de certificado de numeracion domiciliaria para inmueble nuevo
+EXP-023|48963214|Sandra Milagros|Alvarez Rios|salvarez.r@yahoo.com|966321478|Control canino|Campana de vacunacion antirrabica y registro municipal de mascotas
+EXP-024|70123654|Brayan Steeven|Huaman Quispe|bhuaman@gmail.com|955214789|Becas y juventud|Inscripcion al programa municipal de talleres gratuitos de programacion
+EXP-025|44589632|Beatriz Adriana|Lozano Pineda|blozano@hotmail.com|944123698|Anuncios publicitarios|Autorizacion para instalacion de letrero luminoso en fachada de farmacia
+EXP-026|08963214|Ricardo Martin|Caceres Solis|rcaceres@gmail.com|933654789|Licencia de edificacion|Ampliacion de segundo piso de vivienda unifamiliar en Urb. Azcarrunz
+EXP-027|76321458|Natalia Jimena|Benitez Castro|nbenitez@outlook.com|922587412|Omaped|Inscripcion en el registro municipal de personas con discapacidad
+EXP-028|45698741|Fernando Jose|Carrillo Mora|fcarrillo@gmail.com|911478523|Semaforizacion|Sincronizacion de semaforo peatonal en interseccion de Av. Piramide del Sol
+EXP-029|09123456|Monica Cecilia|Velasquez Nuñez|mvelasquez@gmail.com|996325874|Comercio ambulatorio|Queja por ocupacion de veredas peatonales alrededor del mercado Valle Sagrado
+EXP-030|72985632|Cristian Alexis|Poma Sanchez|cpoma.s@upn.pe|985214796|Acceso a la informacion|Solicitud de presupuesto ejecutado en obras viales durante el primer semestre
+EXP-031|41852963|Silvia Lorena|Zavala Bustamante|szavala@hotmail.com|974125896|Desratizacion|Fumigacion y desratizacion urgente en canales de regadio cercanos a viviendas
+EXP-032|07963258|Guillermo Raul|Espinoza Vargas|gespinoza@gmail.com|963214587|Exoneracion predial|Solicitud de deduccion de 50 UIT por condicion de adulto mayor pensionista
+EXP-033|74125896|Andrea Carolina|Montoya Salas|amontoya@gmail.com|952147896|Voluntariado ambiental|Registro de brigada vecinal para arborizacion en laderas de Cerro San Cristobal
+EXP-034|46321478|Victor Hugo|Alarcon Mejia|valarcon@outlook.com|941236985|Cierre de zanjas|Empresa contratista dejo vereda abierta sin señalizacion en Jr. Los Zafiros
+EXP-035|08741258|Teresa de Jesus|Guzman Roman|tguzman@gmail.com|930125478|Vaso de leche|Actualizacion de padron de beneficiarios del comite vecinal sector Canto Chico
+EXP-036|71852369|Daniel Eduardo|Salazar Ochoa|dsalazar@gmail.com|918745632|Camaras|Reporte de camara de seguridad girada hacia pared en Av. El Bosque
+EXP-037|49632147|Katia Vanessa|Rojas Figueroa|krojas.f@hotmail.com|989654123|Certificado de compatibilidad|Consulta de compatibilidad de uso para abrir consultorio odontologico
+EXP-038|06987451|Alfredo Enrique|Bautista Tello|abautista@gmail.com|978541236|Recoleccion de desmonte|Solicitud de maquinaria para retiro de desmonte acumulado en via publica
+EXP-039|75896321|Stephany Nicole|Villanueva Paz|svillanueva@outlook.com|967412358|Cultura y deporte|Reserva de cancha sintetica municipal para campeonato juvenil interbarrios
+EXP-040|42147852|Marco Antonio|Aguirre Chavez|maguirre@gmail.com|956321478|Inspeccion sanitaria|Control de salubridad en puestos de venta de comida rapida en paradero 5
+EXP-041|09321654|Yolanda Esther|Pacheco Rivas|ypacheco@yahoo.com|945214789|Alumbrado publico|Reposicion de luminarias LED fundidas en pasaje peatonal de Caja de Agua
+EXP-042|73214569|Sebastian Mateo|Ibarra Cardenas|sibarra@gmail.com|934125698|Queja vecinal|Reclamo por construccion sin cerco perimetrico que arroja material a calle
+EXP-043|47123698|Marisol Roxana|Fernandez Soto|mfernandez@hotmail.com|923654128|Licencia de funcionamiento|Cese temporal de actividades comerciales de libreria por remodelacion
+EXP-044|08147258|Julio Cesar|Navarro Quiroz|jnavarro@gmail.com|912587463|Serenazgo|Solicitud de instalacion de boton de panico vecinal en asociacion de vivienda
+EXP-045|76985214|Claudia Mirella|Paredes Luna|cparedes.l@gmail.com|995123647|Defensa Civil|Evaluacion de riesgo por muro de contencion agrietado en zona alta de Motupe
+EXP-046|43216549|Roberto Carlos|Suarez Delgado|rsuarez@outlook.com|984236517|Arbitrios municipales|Reclamo por cobro duplicado en estado de cuenta de arbitrios del tercer trimestre
+EXP-047|07521489|Luz Marina|Condori Apaza|lcondori@gmail.com|973145268|Registro civil|Solicitud de rectificacion administrativa de acta de nacimiento por error en letra
+EXP-048|70852963|Gianfranco Piero|Valdivia Cruz|gvaldivia@upn.pe|962358147|Acceso a la informacion|Pedido de mapa digitalizado de zonas rigidas de estacionamiento en el distrito
+EXP-049|45987412|Veronica Patricia|Molina Campos|vmolina@hotmail.com|951478963|Poda de arboles|Solicitud de tala controlada de arbol seco con riesgo de caida en parque infantil
+EXP-050|09632587|Ernesto Alonso|Bermudez Silva|ebermudez@gmail.com|940258963|Fiscalizacion|Denuncia por venta de bebidas alcoholicas fuera de horario permitido
+EXP-051|72879693|Ruben Vargas|Vargas|correo@gmail.com|973473713|Seguimiento final|Verificacion de respuesta formal sobre ubicacion de camaras en SJL
+```
+
+### Cómo probarlo al instante
+1. Abre tu archivo `expedientes.txt` en Visual Studio Code, reemplaza todo su contenido con las 51 líneas de arriba y guarda (`Ctrl + S`).
+2. Ejecuta `python main.py`:
+   * **Opción `3` (Listar):** Verás los 51 expedientes ordenados automáticamente de `EXP-001` a `EXP-051`.
+   * **Opción `2` (Buscar por DNI):** Si ingresas `72879693` (tu DNI), verás cómo el algoritmo recupera tus **3 expedientes** (`EXP-001`, `EXP-007` y `EXP-051`) juntos en pantalla.
+   * **Opción `1` (Registrar nuevo):** El sistema continuará automáticamente en `EXP-052`.
